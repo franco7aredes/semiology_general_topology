@@ -1,0 +1,181 @@
+{
+  "config": {
+    "seed": 42,
+    "n_samples": 5000,
+    "epsilon": 0.08,
+    "quotient_eps": 0.05,
+    "metric": "chebyshev"
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "name": "ANAMNESIS",
+      "separation": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic"
+        ],
+        "epsilon": 0.08,
+        "benign_in_red_closure_rate": 0.7073335586346738,
+        "red_in_benign_closure_rate": 0.9304262616364527,
+        "total_overlap_rate": 0.7984,
+        "median_separation_distance": 0.025757777518584518
+      },
+      "quotient": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic"
+        ],
+        "epsilon": 0.05,
+        "n_classes": 1070,
+        "n_ambiguous_classes": 335,
+        "ambiguous_sample_rate": 0.488
+      }
+    },
+    {
+      "stage": 2,
+      "name": "PHYSICAL_EXAM",
+      "separation": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic",
+          "chest_wall_tenderness",
+          "heart_rate",
+          "spo2",
+          "sbp_diff",
+          "unilateral_breath_sounds"
+        ],
+        "epsilon": 0.08,
+        "benign_in_red_closure_rate": 0.1706657654613045,
+        "red_in_benign_closure_rate": 0.14943655071043607,
+        "total_overlap_rate": 0.162,
+        "median_separation_distance": 0.15694103923590644
+      },
+      "quotient": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic",
+          "chest_wall_tenderness",
+          "heart_rate",
+          "spo2",
+          "sbp_diff",
+          "unilateral_breath_sounds"
+        ],
+        "epsilon": 0.05,
+        "n_classes": 4839,
+        "n_ambiguous_classes": 5,
+        "ambiguous_sample_rate": 0.002
+      }
+    },
+    {
+      "stage": 3,
+      "name": "COMPLEMENTARY",
+      "separation": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic",
+          "chest_wall_tenderness",
+          "heart_rate",
+          "spo2",
+          "sbp_diff",
+          "unilateral_breath_sounds",
+          "troponin_log",
+          "d_dimer_log",
+          "st_deviation"
+        ],
+        "epsilon": 0.08,
+        "benign_in_red_closure_rate": 0.002027712064886786,
+        "red_in_benign_closure_rate": 0.0004899559039686428,
+        "total_overlap_rate": 0.0014,
+        "median_separation_distance": 0.35252190352712465
+      },
+      "quotient": {
+        "features": [
+          "pain_intensity",
+          "onset_abruptness",
+          "exertional",
+          "pleuritic",
+          "chest_wall_tenderness",
+          "heart_rate",
+          "spo2",
+          "sbp_diff",
+          "unilateral_breath_sounds",
+          "troponin_log",
+          "d_dimer_log",
+          "st_deviation"
+        ],
+        "epsilon": 0.05,
+        "n_classes": 4995,
+        "n_ambiguous_classes": 0,
+        "ambiguous_sample_rate": 0.0
+      }
+    }
+  ],
+  "greedy_selection": [
+    {
+      "step": 1,
+      "added_feature": "troponin_log",
+      "selected_features": [
+        "troponin_log"
+      ],
+      "total_overlap_rate": 0.8088,
+      "median_separation_distance": 0.00021485606734805707
+    },
+    {
+      "step": 2,
+      "added_feature": "onset_abruptness",
+      "selected_features": [
+        "troponin_log",
+        "onset_abruptness"
+      ],
+      "total_overlap_rate": 0.547,
+      "median_separation_distance": 0.06364532912912835
+    },
+    {
+      "step": 3,
+      "added_feature": "spo2",
+      "selected_features": [
+        "troponin_log",
+        "onset_abruptness",
+        "spo2"
+      ],
+      "total_overlap_rate": 0.154,
+      "median_separation_distance": 0.15842205953923544
+    },
+    {
+      "step": 4,
+      "added_feature": "d_dimer_log",
+      "selected_features": [
+        "troponin_log",
+        "onset_abruptness",
+        "spo2",
+        "d_dimer_log"
+      ],
+      "total_overlap_rate": 0.03,
+      "median_separation_distance": 0.2003131157579388
+    },
+    {
+      "step": 5,
+      "added_feature": "pain_intensity",
+      "selected_features": [
+        "troponin_log",
+        "onset_abruptness",
+        "spo2",
+        "d_dimer_log",
+        "pain_intensity"
+      ],
+      "total_overlap_rate": 0.0078,
+      "median_separation_distance": 0.24462690767911088
+    }
+  ]
+}
