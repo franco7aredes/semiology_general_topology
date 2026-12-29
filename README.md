@@ -1,4 +1,8 @@
+## Topological Semiology: A Point-Set Topology Framework for Differential Diagnosis of Acute Chest Pain
+
 A mathematical and computational framework modeling clinical semiology and differential diagnosis using **General Topology**. Developed as an applied project aligned with the *Topología General* syllabus (FAMAF, Universidad Nacional de Córdoba).
+
+[![View on Overleaf](https://img.shields.io/badge/Overleaf-Read%20Paper-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/project/6b330808286293f5d5984a69/share#2f120c66fcabbc728eb4bfc0d1ae7b62da4d908bba929325)
 
 ## Overview
 
@@ -11,6 +15,12 @@ This project formalizes that process strictly within point-set topology:
 - **Separation Axioms & Quotient Spaces:** Early diagnostic stages fail to be Hausdorff ($T_2$): distinct pathologies share open neighborhoods and are topologically indistinguishable. The quotient space $X / \sim_k$ formalizes the distinguishable syndromes at stage $k$.
 - **Point-Separating Families:** Feature selection is framed as finding a minimal family of clinical functions that separates points (or separates benign from red-flag closed sets).
 - **Urysohn's Lemma:** Once separation is achieved, a continuous triage risk score $g: X \to [0, 1]$ separating disjoint closed sets $A$ (benign) and $B$ (red-flag) is explicitly constructed.
+
+## Documentation
+
+The formal mathematical framework—including proofs of diagnostic refinement, quotient space ambiguity, the greedy separating-family algorithm, and the Urysohn triage score—is available to read and compile directly on Overleaf:
+
+[![View on Overleaf](https://img.shields.io/badge/Overleaf-Read%20Paper-47A141?logo=overleaf&logoColor=white)](https://www.overleaf.com/project/6b330808286293f5d5984a69/share#2f120c66fcabbc728eb4bfc0d1ae7b62da4d908bba929325)
 
 ## Repository Structure
 
