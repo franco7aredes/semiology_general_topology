@@ -14,7 +14,7 @@ from semiology_topo.topology.initial_space import EvaluationMap
 
 @dataclass(frozen=True)
 class UrysohnFunction:
-    """
+    r"""
     Continuous triage score g(x) = d(x, A) / (d(x, A) + d(x, B)).
 
     Properties:
